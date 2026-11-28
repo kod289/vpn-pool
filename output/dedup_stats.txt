@@ -1,3 +1,3 @@
-Input configs: 1692
-Unique endpoints: 1413
-Removed duplicates: 279
+Input configs: 990
+Unique endpoints: 844
+Removed duplicates: 146

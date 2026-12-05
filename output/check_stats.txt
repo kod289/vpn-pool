@@ -1,7 +1,7 @@
-Input endpoints: 2389
-TCP reachable: 1059
-TCP unreachable: 1330
-Reachable percentage: 44.3%
-Average latency: 166 ms
-Minimum latency: 6 ms
-Maximum latency: 2911 ms
+Input endpoints: 2871
+TCP reachable: 1335
+TCP unreachable: 1536
+Reachable percentage: 46.5%
+Average latency: 187 ms
+Minimum latency: 4 ms
+Maximum latency: 3556 ms

@@ -1,6 +1,6 @@
-Input: 611
-Quality OK: 602
-Removed: 9
+Input: 761
+Quality OK: 749
+Removed: 12
 
 Reasons:
-bad_transport: 9
+bad_transport: 12

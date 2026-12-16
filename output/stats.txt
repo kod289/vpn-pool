@@ -1,6 +1,6 @@
 v2rayroot_vless: 263 configs
 v2rayroot_vmess: 14 configs
 v2rayroot_ss: 301 configs
-igareck_vless: 3142 configs
-igareck_ss: 956 configs
+igareck_vless: 1202 configs
+igareck_ss: 1028 configs
 artembsk_vless: 102 configs

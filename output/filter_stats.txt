@@ -1,3 +1,3 @@
-Input: 1452
-Clean: 1082
-Removed: 370
+Input: 1481
+Clean: 1182
+Removed: 299

@@ -1,2 +1,0 @@
-trojan://426c7116-e852-419a-96da-2a431e965134@zhilegelian2.bpca2026.top:443?security=tls&sni=zhilegelian2.bpca2026.top&type=ws&path=%2Fimages&host=zhilegelian2.bpca2026.top&allowInsecure=1#%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%2C%20Yuanlin%20%7C%20%5BBL%5D
-trojan://F3NzMNuYnG7akU2mSlBY@193.123.160.109:8443?allowInsecure=1&insecure=1&type=tcp&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20Japan%2C%20Inzai%20%28Otsuka%29%20%7C%20%5BBL%5D

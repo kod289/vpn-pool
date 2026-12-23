@@ -1,7 +1,7 @@
-Input: 716
-Quality OK: 705
-Removed: 11
+Input: 3388
+Quality OK: 3374
+Removed: 14
 
 Reasons:
-bad_transport: 10
-reality_no_sni: 1
+bad_transport: 12
+reality_no_sni: 2

@@ -1,6 +1,6 @@
 v2rayroot_vless: 263 configs
 v2rayroot_vmess: 14 configs
 v2rayroot_ss: 301 configs
-igareck_vless: 340 configs
-igareck_ss: 118 configs
+igareck_vless: 3316 configs
+igareck_ss: ERROR: HTTP Error 503: Backend.max_conn reached
 artembsk_vless: 102 configs

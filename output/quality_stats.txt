@@ -1,5 +1,5 @@
-Input: 726
-Quality OK: 717
+Input: 1594
+Quality OK: 1585
 Removed: 9
 
 Reasons:
